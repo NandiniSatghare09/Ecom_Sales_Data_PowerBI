@@ -21,7 +21,6 @@ Regional Trends: Which states are underperforming? Use a Filled Map to highlight
 Discount Impact: Use a Scatter Plot to visualize how different discount levels (e.g., 0% vs 20%+) affect net profit. High discounts on "Machines" or "Tables" often result in losses.
 Shipping Strategy: Analysis shows Standard Class is the most preferred ship mode (roughly 60% of orders), indicating customers prioritize cost over speed.
 
-
 Screenshots / Demos
 Show what the dashboard looks like.
 Example: ![Dashboard Preview](https://github.com/NandiniSatghare09/Ecom_Sales_Data_PowerBI/blob/main/Screenshot%202026-08-03%20125508.png)
